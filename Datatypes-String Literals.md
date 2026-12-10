@@ -9,7 +9,15 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+~~~
+Vmen_stepped_on_the_moon = input("Enter a string: ")
 
+print(men_stepped_on_the_moon)
+~~~
 ## Output
-
+~~~
+Enter a string: Neil Armstrong
+Neil Armstrong
+~~~
 ## Result
+Thus the Python program to read a string from the user and then print it is written and executed
